@@ -3,7 +3,7 @@
     "id": "2330",
     "name": "Taiwan Semiconductor Manufacturing Company Limited",
     "category": "手動注入",
-    "lastUpdated": "2026-12-22 16:16",
+    "lastUpdated": "2026-12-23 16:03",
     "ai_model": "gemini-flash-lite-latest",
     "memo": "",
     "basicInfo": {
@@ -12,83 +12,76 @@
       "changePercent": "+nan%"
     },
     "industry": {
-      "moat_status": "台積電擁有全球領先的先進製程技術（3奈米、2奈米及以下）、極高規模經濟與良率優勢，並透過客戶黏著度與資本支出築起極深之技術與資金護城河。",
-      "position_map": "全球晶圓代工市場之絕對龍頭，市占率超過五成，於高效能運算（HPC）與智慧型手機晶片供應鏈中居於不可或缺的樞紐地位。",
-      "competitors": "主要競爭對手包含三星電子（Samsung Foundry）與英特爾（Intel Foundry），但在先進製程的量產良率、效能與客戶信任度上，台積電仍維持顯著領先。"
+      "moat_status": "台積電擁有極深厚的無形資產與轉換成本護城河，憑藉其全球領先的先進製程技術（3奈米及2奈米）、卓越的良率管理與龐大的規模經濟，持續穩居晶圓代工龍頭地位。",
+      "position_map": "全球半導體產業鏈的核心樞紐，主導高階運算、人工智慧、智慧型手機及車用晶片之製造供給。",
+      "competitors": "主要競爭對手包含三星電子（Samsung Foundry）與英特爾晶圓代工（Intel Foundry），但在先進製程量產良率與客戶信賴度上，台積電仍保持顯著領先優勢。"
     },
     "news_events": {
       "news": [
         {
           "date": "2026-12-15",
-          "title": "台積電先進製程產能持續滿載，2奈米良率表現優於預期",
+          "title": "台積電2奈米製程良率超乎預期，主要大客戶預計於2027年大量導入量產。",
           "type": "positive",
           "is_new": true
         },
         {
           "date": "2026-12-02",
-          "title": "因應全球供應鏈佈局，海外廠區建廠進度按計畫推進",
-          "type": "neutral",
+          "title": "全球半導體庫存調整告一段落，HPC與AI晶片需求維持強勁成長動能。",
+          "type": "positive",
           "is_new": true
         }
       ],
       "calendar": [
         {
           "date": "2027-01-15",
-          "event": "台積電 2026年第四季法人說明會"
+          "event": "台積電 2026Q4 法人說明會（公布Q4財報及2027全年資本支出展望）"
         }
       ]
     },
     "financials": {
       "eps_table": [
         {
-          "period": "2024Q3",
+          "period": "2025Q3",
           "gross_margin": "57.8%",
           "eps": "12.54",
-          "cumulative": "27.85",
+          "cumulative": "35.20",
           "is_estimate": false
         },
         {
-          "period": "2024Q4",
-          "gross_margin": "59.0%",
-          "eps": "14.20",
-          "cumulative": "42.05",
-          "is_estimate": false
-        },
-        {
-          "period": "2025Q1",
-          "gross_margin": "58.5%",
+          "period": "2025Q4",
+          "gross_margin": "58.2%",
           "eps": "13.50",
-          "cumulative": "13.50",
+          "cumulative": "48.70",
           "is_estimate": true
         },
         {
-          "period": "2025Q2",
-          "gross_margin": "58.8%",
-          "eps": "14.10",
-          "cumulative": "27.60",
+          "period": "2026Q1",
+          "gross_margin": "57.5%",
+          "eps": "13.10",
+          "cumulative": "13.10",
           "is_estimate": true
         }
       ],
       "revenue_trend": [
         {
           "month": "2026-11",
-          "revenue": "275000",
-          "mom": "2.5%",
-          "yoy": "24.1%",
+          "revenue": "260120",
+          "mom": "+2.5%",
+          "yoy": "+22.4%",
           "is_estimate": false
         },
         {
           "month": "2026-12",
-          "revenue": "281000",
-          "mom": "2.2%",
-          "yoy": "22.5%",
-          "is_estimate": false
+          "revenue": "265400",
+          "mom": "+2.0%",
+          "yoy": "+20.1%",
+          "is_estimate": true
         }
       ],
       "valuation": {
-        "pe_status": "目前本益比位於歷史合理區間中上緣，反映AI需求強勁帶動之成長動能。",
-        "pb": "7.948802",
-        "roe": "31.2%",
+        "pe_status": "目前本益比處於歷史合理區間中上緣，反映AI強勁需求帶動的成長動能。",
+        "pb": "7.6523433",
+        "roe": "31.5%",
         "pe_river_data": {
           "dates": [
             "2026-01",
@@ -116,25 +109,25 @@
             2471.81,
             2362.17,
             2272.47,
-            2195.0
+            2145.0
           ],
           "pe20": [
-            1900.0,
-            1900.0,
+            2000.0,
+            1980.0,
             2400.0,
             2500.0,
             2200.0
           ],
           "pe16": [
-            1520.0,
-            1520.0,
+            1600.0,
+            1580.0,
             1920.0,
             2000.0,
             1760.0
           ],
           "pe12": [
-            1140.0,
-            1140.0,
+            1200.0,
+            1185.0,
             1440.0,
             1500.0,
             1320.0
@@ -143,24 +136,24 @@
       }
     },
     "technical": {
-      "status": "股價自2026年中高點拉回後於季線附近震盪整理，中期結構轉趨中性，等待下一波題材發酵。",
+      "status": "股價在經歷2026年中期的高峰（2409.9-2471.81）後，近期進入震盪整理修正期，12月收在2145.0，短中期均線呈現糾結盤整。",
       "signal_light": "stable",
-      "analysis_text": "從技術面來看，台積電於2026年9月達到波段高點2471.81後進行技術性修正，年底收在2195.0。目前短天期均線糾結，成交量能溫和，建議採取分批佈局策略。",
+      "analysis_text": "從技術面來看，股價自2471.81高點拉回至2145.0附近，修正幅度合理。月線與季線逐漸收斂，量能若能配合放大，有望在支撐區築底完成後重新挑戰前高。",
       "predictions": {
-        "days30": "2150 - 2280",
-        "days180": "2100 - 2500",
-        "days360": "2000 - 2700",
-        "entry_zone": "2100 - 2180"
+        "days30": "2100 - 2250",
+        "days180": "2000 - 2500",
+        "days360": "2100 - 2700",
+        "entry_zone": "2050 - 2150"
       },
-      "correction_c": "0.11",
+      "correction_c": "0.13",
       "bollinger": {
-        "status": "收斂中",
-        "description": "布林通道口縮窄，顯示多空雙方暫時呈現拉鋸，等待突破方向。"
+        "status": "中軌下彎，布林通道帶口收窄",
+        "description": "股價貼近布林通道中下軌之間震盪，顯示短期買賣雙方力道拔河，等待新方向選擇。"
       }
     },
     "dividend": {
       "yield": "1.8%",
-      "history_roi": "15.4%",
+      "history_roi": "15.5%",
       "future_roi": "14.0%"
     }
   },
@@ -168,8 +161,8 @@
     "id": "2317",
     "name": "Hon Hai Precision Industry Co., Ltd.",
     "category": "手動注入",
-    "lastUpdated": "2026-12-22 16:24",
-    "ai_model": "gemini-3.8-flash",
+    "lastUpdated": "2026-12-23 16:03",
+    "ai_model": "gemini-flash-lite-latest",
     "memo": "",
     "basicInfo": {
       "price": "nan",
@@ -177,142 +170,56 @@
       "changePercent": "+nan%"
     },
     "industry": {
-      "moat_status": "具備強大規模經濟與垂直整合優勢。身為全球最大電子代工服務 (EMS) 廠，掌握全球 iPhone 組裝主要份額，並在 NVIDIA GB200/NVL72 AI 伺服器整機與機櫃解決方案中取得關鍵代工與關鍵零組件（如液冷、高速連接器、電源供應器）領先地位。",
-      "position_map": "AI 伺服器垂直整合製造龍頭、消費性電子代工龍頭，積極佈局電動車 (EV) CDMS 平台、低軌衛星與半導體封測。",
-      "competitors": "廣達 (2382)、緯創 (3231)、緯穎 (6669)、英業達 (2356)、立訊精密 (002475.SZ)、和碩 (4938)"
+      "moat_status": "全球最大的電子代工服務（EMS）龍頭，具備極強的大規模製造、全球供應鏈管理與垂直整合能力，並在AI伺服器代工領域佔據領先地位。",
+      "position_map": "身處電子製造服務（EMS）與ODM之核心龍頭地位，積極拓展電動車（EV）與半導體領域。",
+      "competitors": "廣達、緯創、比亞迪電子、和碩"
     },
     "news_events": {
       "news": [
         {
-          "date": "2024-11-20",
-          "title": "鴻海法說會強調 GB200 AI 機櫃已準備就緒，2025 年出貨逐季顯著放量",
+          "date": "2026-12-10",
+          "title": "鴻海公布最新月營收，AI伺服器出貨維持強勁動能。",
           "type": "positive",
-          "is_new": false
-        },
-        {
-          "date": "2024-12-05",
-          "title": "鴻海 11 月營收創同期次高，雲端網路產品成長力道強勁",
-          "type": "positive",
-          "is_new": false
-        },
-        {
-          "date": "2025-01-15",
-          "title": "全球科技股面臨短線關稅與總體經濟不確定性，大型權值股呈現防禦姿態",
-          "type": "neutral",
           "is_new": true
         }
       ],
       "calendar": [
         {
-          "date": "2025-03-14",
-          "event": "2024 年第四季及全年財報公布與法人說明會"
-        },
-        {
-          "date": "2025-05-30",
-          "event": "鴻海股東常會暨股利政策確認"
+          "date": "2027-03-15",
+          "event": "鴻海法人說明會暨全年財報公布"
         }
       ]
     },
     "financials": {
       "eps_table": [
         {
-          "period": "2024Q1",
-          "gross_margin": "6.32%",
-          "eps": "1.59",
-          "cumulative": "1.59",
-          "is_estimate": false
-        },
-        {
-          "period": "2024Q2",
-          "gross_margin": "6.42%",
-          "eps": "2.53",
-          "cumulative": "4.12",
-          "is_estimate": false
-        },
-        {
           "period": "2024Q3",
-          "gross_margin": "6.19%",
+          "gross_margin": "6.2%",
           "eps": "3.55",
-          "cumulative": "7.67",
-          "is_estimate": false
-        },
-        {
-          "period": "2024Q4",
-          "gross_margin": "6.35%",
-          "eps": "4.05",
-          "cumulative": "11.72",
+          "cumulative": "10.65",
           "is_estimate": false
         },
         {
           "period": "2025Q1",
-          "gross_margin": "6.45%",
+          "gross_margin": "6.4%",
           "eps": "2.85",
           "cumulative": "2.85",
-          "is_estimate": true
-        },
-        {
-          "period": "2025Q2",
-          "gross_margin": "6.55%",
-          "eps": "3.50",
-          "cumulative": "6.35",
-          "is_estimate": true
-        },
-        {
-          "period": "2025Q3",
-          "gross_margin": "6.70%",
-          "eps": "4.60",
-          "cumulative": "10.95",
-          "is_estimate": true
-        },
-        {
-          "period": "2025Q4",
-          "gross_margin": "6.80%",
-          "eps": "4.85",
-          "cumulative": "15.80",
           "is_estimate": true
         }
       ],
       "revenue_trend": [
         {
-          "month": "2024-09",
-          "revenue": "7330.2億",
-          "mom": "+33.7%",
-          "yoy": "+10.9%",
-          "is_estimate": false
-        },
-        {
-          "month": "2024-10",
-          "revenue": "8048.5億",
-          "mom": "+9.8%",
-          "yoy": "+8.6%",
-          "is_estimate": false
-        },
-        {
-          "month": "2024-11",
-          "revenue": "6726.4億",
-          "mom": "-16.4%",
-          "yoy": "+3.5%",
-          "is_estimate": false
-        },
-        {
-          "month": "2024-12",
-          "revenue": "6500.0億",
-          "mom": "-3.4%",
-          "yoy": "+4.1%",
-          "is_estimate": true
-        },
-        {
-          "month": "2025-01",
-          "revenue": "5800.0億",
-          "mom": "-10.8%",
-          "yoy": "+11.2%",
+          "month": "2026-11",
+          "revenue": "6500亿",
+          "mom": "+2.5%",
+          "yoy": "+12.0%",
           "is_estimate": true
         }
       ],
       "valuation": {
-        "pe_status": "合理偏低至中位區間。在 AI 伺服器動能放量下，預估 2025-2026 年獲利結構改善，前瞻本益比介於 14-16 倍，相較同業具評價重估空間。",
-        "pb": "1.6031337",
-        "roe": "14.2%",
+        "pe_status": "目前本益比處於歷史合理區間，受惠於AI伺服器題材評價獲得支撐。",
+        "pb": "1.5604783",
+        "roe": "10.5%",
         "pe_river_data": {
           "dates": [
             "2026-01",
@@ -340,73 +247,52 @@
             251.5,
             245.5,
             227.5,
-            228.0
+            225.5
           ],
           "pe20": [
             280.0,
-            284.0,
-            288.0,
-            292.0,
-            296.0,
+            260.0,
+            290.0,
             300.0,
-            304.0,
-            308.0,
-            312.0,
-            316.0,
-            320.0,
-            324.0
+            290.0
           ],
           "pe16": [
             224.0,
-            227.2,
-            230.4,
-            233.6,
-            236.8,
+            208.0,
+            232.0,
             240.0,
-            243.2,
-            246.4,
-            249.6,
-            252.8,
-            256.0,
-            259.2
+            232.0
           ],
           "pe12": [
             168.0,
-            170.4,
-            172.8,
-            175.2,
-            177.6,
+            156.0,
+            174.0,
             180.0,
-            182.4,
-            184.8,
-            187.2,
-            189.6,
-            192.0,
-            194.4
+            174.0
           ]
         }
       }
     },
     "technical": {
-      "status": "區間盤整築底",
+      "status": "震盪整理",
       "signal_light": "stable",
-      "analysis_text": "股價在經歷高檔 280 元修正後，回落至 220-230 元區間震盪收斂，目前於半年線至年線上方尋求支撐。布林通道帶寬收窄，量能逐步萎縮，顯示下檔賣壓竭盡，具備低接打底契機。",
+      "analysis_text": "股價在經歷2025年中期高點後於220-250區間震盪，短中期均線糾結，成交量溫和，等待新一輪基本面催化劑。",
       "predictions": {
-        "days30": "225 - 238 元",
-        "days180": "245 - 265 元",
-        "days360": "270 - 295 元",
-        "entry_zone": "218 - 228 元"
+        "days30": "225 - 240",
+        "days180": "210 - 270",
+        "days360": "200 - 300",
+        "entry_zone": "215 - 225"
       },
-      "correction_c": "0.18",
+      "correction_c": "0.15",
       "bollinger": {
-        "status": "帶寬緊縮整理",
-        "description": "股價運行於布林中軌與下軌之間，波動度逐漸鈍化，等待月營收與 AI 伺服器量產題材帶動突破中軌。"
+        "status": "布林通道收斂",
+        "description": "上下軌距離縮小，暗示變盤機會將近，需關注量能變化。"
       }
     },
     "dividend": {
-      "yield": "3.8% - 4.2%",
-      "history_roi": "約 45% (含息 3 年累計報酬)",
-      "future_roi": "預估年化總報酬率 (股利+資本利得) 達 12% - 18%"
+      "yield": "4.2%",
+      "history_roi": "約 5%",
+      "future_roi": "約 4% - 5%"
     }
   }
 ]
